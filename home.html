@@ -1,0 +1,62 @@
+<DOCTYPE! html>
+<html>
+    <head>
+
+    <title>
+        home
+    </title>
+
+    <style>
+
+    #my {
+		zoom: 100%;
+	}
+    center {
+        margin: auto;
+        width: 50%;
+        padding: 10px;
+    }
+    button {
+        width: 200px;
+        cursor: pointer;
+        border: none;
+        overflow: none;
+        outline: none;
+        background-color: transparent;
+        align-items: center;
+        
+    }
+    .home {
+        position: absolute;
+        left: 750;
+        top: 350;
+    }
+    .door {
+        position: absolute;
+        left: 680;
+        top: 26;
+    }
+
+    </style>
+    </head>
+
+    <body>
+
+        <button id="homeicon">
+            <img class="home" src="Cropped/House.png" width="15%">
+        </button>
+
+        <img class="door" src="Cropped/Door.png" width="25%" id="dooricon" hidden>
+
+        <script>
+            const toggleImageButton = document.getElementById("homeicon");
+            const myImage = document.getElementById("dooricon");
+      
+            toggleImageButton.addEventListener("click", () => {
+                myImage.hidden = !myImage.hidden;
+            });
+   </script>
+
+
+    </body>
+</html>
