@@ -45,16 +45,29 @@
         <button id="homeicon">
             <img class="home" src="Cropped/House.png" width="15%">
         </button>
+        
+        <button id="knockdoor">
+            <img class="door" src="Cropped/Door.png" width="25%" id="dooricon" hidden>
+        </button>
 
-        <img class="door" src="Cropped/Door.png" width="25%" id="dooricon" hidden>
-
-        <script>
-            const toggleImageButton = document.getElementById("homeicon");
-            const myImage = document.getElementById("dooricon");
+    <script>
+        const toggleImageButton = document.getElementById("homeicon");
+        const myImage = document.getElementById("dooricon");
       
-            toggleImageButton.addEventListener("click", () => {
-                myImage.hidden = !myImage.hidden;
-            });
+        toggleImageButton.addEventListener("click", () => {
+            myImage.hidden = !myImage.hidden;
+        });
+        let clickCount = 0;
+        const button = document.getElementById("knockdoor");
+
+        button.addEventListener("click", function() {
+            clickCount++;
+
+            if (clickCount === 7) {
+                
+                window.location.href = "isanybodyhome.html";
+            }
+        });
    </script>
 
 
